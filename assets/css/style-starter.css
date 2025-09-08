@@ -10584,6 +10584,40 @@ section.w3l-grid-quote h3 {
   border-left: 0px;
   border-right: 0px; }
 
+  .cta-buttons {
+  margin-top: 30px;
+}
+
+.btn1 {
+  display: inline-block;
+  padding: 14px 28px;
+  margin-right: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn1-primary {
+  background-color: #2563eb; /* blue */
+  color: #fff;
+}
+
+.btn1-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.btn1-secondary {
+  background-color: #f3f4f6; /* light grey */
+  color: #111827;
+  border: 1px solid #d1d5db;
+}
+
+.btn1-secondary:hover {
+  background-color: #e5e7eb;
+}
+
+
 @media (max-width: 992px) {
   .stats_info p {
     font-size: 40px;
